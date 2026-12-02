@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="The personal digital portfolio of Mohammad Mubin Islam Sowad.">
+  <title>SOWAD — Digital Identity</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090b10;--panel:rgba(255,255,255,.075);--line:rgba(255,255,255,.12);--text:#f5f6fa;--muted:#a3a8b5;--accent:#9bbcff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#26334b 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(100% - 32px,920px);margin:auto}
+    nav{position:sticky;top:12px;z-index:5;margin:14px auto 34px;width:min(100% - 28px,720px);display:flex;justify-content:center;gap:6px;padding:8px;border:1px solid var(--line);border-radius:24px;background:rgba(18,21,29,.72);backdrop-filter:blur(22px)}
+    nav a{font-size:13px;color:var(--muted);padding:8px 12px;border-radius:16px}nav a:hover{background:rgba(255,255,255,.1);color:white}
+    .hero{text-align:center;padding:26px 0 44px}.avatar{width:142px;height:142px;object-fit:cover;border-radius:38px;border:1px solid var(--line);box-shadow:0 18px 55px #0009}
+    .eyebrow{color:var(--accent);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 8px}
+    h1{font-size:clamp(30px,7vw,52px);line-height:1.12;letter-spacing:-.04em;margin:0}.bangla{font-size:clamp(19px,4vw,25px);color:#d6d9e2;margin:10px 0}
+    .intro{max-width:560px;color:var(--muted);margin:14px auto 22px}.pill{display:inline-flex;padding:9px 15px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:13px;color:#dce6ff}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{padding:22px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.035));backdrop-filter:blur(16px);box-shadow:0 12px 35px #0002}
+    section{margin:20px 0 42px;scroll-margin-top:100px}h2{font-size:22px;letter-spacing:-.025em;margin:0 0 14px}.muted{color:var(--muted)}.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 10px;margin:5px 5px 0 0;color:#d8deea;font-size:12px}
+    .links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.link{padding:13px 15px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.045);color:#dce6ff}.link span{color:var(--muted);font-size:12px;display:block}
+    .placeholder{border:1px dashed rgba(255,255,255,.22);border-radius:16px;padding:15px;color:var(--muted);font-size:14px}
+    footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 42px}
+    @media(max-width:600px){nav{justify-content:flex-start;overflow:auto}nav a{white-space:nowrap}.grid{grid-template-columns:1fr}.links{grid-template-columns:1fr}.hero{padding-top:10px}}
+  </style>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#contributions">Contributions</a><a href="#socials">Socials</a><a href="#contact">Contact</a>
+  </nav>
+  <main class="wrap">
+    <header class="hero">
+      <img class="avatar" src="profile.png" alt="Profile photo of Mohammad Mubin Islam Sowad">
+      <p class="eyebrow">Personal Digital Identity</p>
+      <h1>Mohammad Mubin Islam Sowad</h1>
+      <p class="bangla" lang="bn">মোহাম্মদ মুবিন ইসলাম সওয়াদ</p>
+      <p class="intro">Welcome to my corner of the internet. This is where I share my projects, online contributions and the things I create.</p>
+      <span class="pill">@techsowad-101</span>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p class="muted">I'm building my digital identity and exploring technology, apps, games and AI. More about me will be added here soon.</p>
+        <span class="tag">Technology</span><span class="tag">App Development</span><span class="tag">Game Projects</span><span class="tag">AI</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <article class="card"><h3>Apps & Experiments</h3><p class="muted">A collection of app ideas and experiments. Project links coming soon.</p></article>
+        <article class="card"><h3>Game Development</h3><p class="muted">Game concepts, prototypes and development updates. More details coming soon.</p></article>
+      </div>
+    </section>
+
+    <section id="contributions">
+      <h2>Online Contributions</h2>
+      <div class="card"><p class="muted">My open-source work, repositories, collaborations and other online contributions will appear here.</p><a class="link" href="https://github.com/techsowad-101" target="_blank" rel="noopener">GitHub <span>github.com/techsowad-101 ↗</span></a></div>
+    </section>
+
+    <section id="socials">
+      <h2>Find Me Online</h2>
+      <div class="links">
+        <a class="link" href="https://github.com/techsowad-101" target="_blank" rel="noopener">GitHub <span>@techsowad-101 ↗</span></a>
+        <div class="placeholder">Other social links will be added when you share them.</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card"><p class="muted">For now, you can reach me through my public GitHub profile. An email/contact link can be added later.</p></div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Mohammad Mubin Islam Sowad · Built with care</footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
